@@ -38,7 +38,7 @@ keine KI, und nichts wird gesendet. Die Vorführung läuft auf panoherbe.com, oh
 
 </details>
 
-> **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `3944f2b` stehen unter AGPL-3.0 und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
+> **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `3944f2b` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
 > **Vorführung und Einsicht im Termin für Verwaltungen, Vergabestellen und Partner auf Anfrage:** [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com).
 
 ## So arbeitet man damit
@@ -90,6 +90,6 @@ der Anweisungen. Ein Vorschlag dauert mit dem großen Modell auf einer Grafikkar
 
 ## Lizenz
 
-© 2026 Panagiotis Herbe, alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Diese Demo-Version ist nicht unter einer offenen Lizenz veröffentlicht; Nutzung und Betrieb nur mit Vertrag. Fassungen bis einschließlich Commit `3944f2b` stehen unter AGPL-3.0 und bleiben unter dieser Lizenz. Fremde Bestandteile behalten ihre eigene Lizenz: Sprachmodell Qwen3.8 und Suchmodell EmbeddingGemma 2 (Apache 2.0), OMG SysML v2 Pilot Implementation (EPL-2.0).
+© 2026 Panagiotis Herbe, alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Diese Demo-Version ist nicht unter einer offenen Lizenz veröffentlicht; Nutzung und Betrieb nur mit Vertrag. Fassungen bis einschließlich Commit `3944f2b` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz. Fremde Bestandteile behalten ihre eigene Lizenz: Sprachmodell Qwen3.8 und Suchmodell EmbeddingGemma 2 (Apache 2.0), OMG SysML v2 Pilot Implementation (EPL-2.0).
 
 Panagiotis Herbe · [panoherbe.com](https://panoherbe.com) · [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com)
